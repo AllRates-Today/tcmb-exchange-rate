@@ -32,53 +32,53 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-30 by Central Bank of Türkiye — 43 rates. Updated 2026-11-30.</summary>
+<summary>Table as text: published 2026-12-01 by Central Bank of Türkiye — 43 rates. Updated 2026-12-02.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | TRY | buy | 13.7319 |
-| AED | TRY | sell | 13.9116 |
-| AUD | TRY | buy | 33.5007 |
-| AUD | TRY | sell | 33.7192 |
-| AZN | TRY | buy | 29.6678 |
-| AZN | TRY | sell | 30.056 |
-| CAD | TRY | buy | 35.4883 |
-| CAD | TRY | sell | 35.6484 |
-| CHF | TRY | buy | 60.3078 |
-| CHF | TRY | sell | 60.695 |
-| CNY | TRY | buy | 7.5812 |
-| CNY | TRY | sell | 7.6804 |
-| DKK | TRY | buy | 7.3923 |
-| DKK | TRY | sell | 7.4286 |
-| EUR | TRY | buy | 55.3346 |
-| EUR | TRY | sell | 55.4343 |
-| GBP | TRY | buy | 66.1793 |
-| GBP | TRY | sell | 66.5243 |
-| JPY | TRY | buy | 0.316863 |
-| JPY | TRY | sell | 0.318961 |
-| KRW | TRY | buy | 0.03797 |
-| KRW | TRY | sell | 0.03846 |
-| KWD | TRY | buy | 163.2209 |
-| KWD | TRY | sell | 165.3566 |
-| KZT | TRY | buy | 0.11018 |
-| KZT | TRY | sell | 0.11162 |
-| NOK | TRY | buy | 5.1454 |
-| NOK | TRY | sell | 5.18 |
-| PKR | TRY | buy | 0.18252 |
-| PKR | TRY | sell | 0.18491 |
-| QAR | TRY | buy | 13.8359 |
-| QAR | TRY | sell | 14.0169 |
-| RON | TRY | buy | 10.2996 |
-| RON | TRY | sell | 10.4344 |
-| RUB | TRY | buy | 0.6126 |
-| RUB | TRY | sell | 0.62061 |
-| SAR | TRY | buy | 13.518 |
-| SAR | TRY | sell | 13.5424 |
-| SEK | TRY | buy | 4.9052 |
-| SEK | TRY | sell | 4.956 |
-| USD | TRY | buy | 50.7195 |
-| USD | TRY | sell | 50.8109 |
-| XDR | TRY | buy | 68.082 |
+| AED | TRY | buy | 13.7393 |
+| AED | TRY | sell | 13.9191 |
+| AUD | TRY | buy | 33.6578 |
+| AUD | TRY | sell | 33.8773 |
+| AZN | TRY | buy | 29.6836 |
+| AZN | TRY | sell | 30.072 |
+| CAD | TRY | buy | 35.5425 |
+| CAD | TRY | sell | 35.7029 |
+| CHF | TRY | buy | 60.2963 |
+| CHF | TRY | sell | 60.6834 |
+| CNY | TRY | buy | 7.5789 |
+| CNY | TRY | sell | 7.678 |
+| DKK | TRY | buy | 7.3986 |
+| DKK | TRY | sell | 7.4349 |
+| EUR | TRY | buy | 55.3806 |
+| EUR | TRY | sell | 55.4804 |
+| GBP | TRY | buy | 66.2235 |
+| GBP | TRY | sell | 66.5688 |
+| JPY | TRY | buy | 0.316796 |
+| JPY | TRY | sell | 0.318893 |
+| KRW | TRY | buy | 0.03804 |
+| KRW | TRY | sell | 0.03854 |
+| KWD | TRY | buy | 163.2288 |
+| KWD | TRY | sell | 165.3646 |
+| KZT | TRY | buy | 0.11082 |
+| KZT | TRY | sell | 0.11227 |
+| NOK | TRY | buy | 5.1699 |
+| NOK | TRY | sell | 5.2047 |
+| PKR | TRY | buy | 0.18262 |
+| PKR | TRY | sell | 0.18501 |
+| QAR | TRY | buy | 13.8433 |
+| QAR | TRY | sell | 14.0244 |
+| RON | TRY | buy | 10.3072 |
+| RON | TRY | sell | 10.4421 |
+| RUB | TRY | buy | 0.60973 |
+| RUB | TRY | sell | 0.6177 |
+| SAR | TRY | buy | 13.5223 |
+| SAR | TRY | sell | 13.5466 |
+| SEK | TRY | buy | 4.9298 |
+| SEK | TRY | sell | 4.9808 |
+| USD | TRY | buy | 50.7466 |
+| USD | TRY | sell | 50.838 |
+| XDR | TRY | buy | 68.115 |
 
 </details>
 
